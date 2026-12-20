@@ -1,0 +1,186 @@
+sheet_row,Prognosis,Time(month),Gender,Age,BMI,Education Level,Smoking History,Drinking History,Hypertension History,Diabetes History,Pathology ID,Child-Pugh class,TNM Stage,Maximum Tumor Diameter,Tumor Number,Differentiation Grade,Tumor Location,Surgical Approach,Vascular Invasion,NLR,PLR,SIRI,SII,LMR,CAR
+2,0,23.81,Female,59,25.4,Junior high and below,Yes,No,Yes,Yes,ICC-00002824,B,II-III,>5 cm,Multiple,Moderate/High differentiation,Left lobe,Laparoscopic surgery,No,2.5,133,1.2,674.6,5.3,0.3
+3,0,23.62,Female,57,21.6,Junior high and below,Yes,Yes,Yes,No,ICC-00001409,A,II-III,≤5 cm,Single,Poor differentiation,Right lobe,Open surgery,Yes,3.1,162.5,1.4,682.5,1.2,0.6
+4,0,23.85,Female,60,24.9,Senior high and above,No,No,Yes,No,ICC-00005506,A,I,≤5 cm,Multiple,Moderate/High differentiation,Left lobe,Open surgery,No,3.6,107.8,1.6,716.9,5.1,0.4
+5,0,24,Male,48,24.7,Senior high and above,No,No,No,Yes,ICC-00005012,A,I,>5 cm,Single,Moderate/High differentiation,Left lobe,Laparoscopic surgery,No,3.6,130.5,1.7,679.8,4.9,0.3
+6,0,23.59,Female,53,23.6,Senior high and above,Yes,No,No,No,ICC-00004657,A,I,>5 cm,Single,Moderate/High differentiation,Bilateral,Open surgery,Yes,3.2,120.7,0.3,724.7,4.1,0.5
+7,0,23.59,Male,70,22.4,Junior high and below,No,Yes,Yes,No,ICC-00003286,A,II-III,≤5 cm,Single,Poor differentiation,Left lobe,Open surgery,No,1.2,117.7,2,689,2.5,0.4
+8,0,24,Male,55,22.6,Senior high and above,Yes,No,No,No,ICC-00002679,A,I,>5 cm,Multiple,Moderate/High differentiation,Bilateral,Open surgery,No,3.5,136.6,1.4,650.6,1.6,0.7
+9,0,23.89,Male,62,24.3,Senior high and above,No,Yes,No,Yes,ICC-00009935,A,I,≤5 cm,Single,Moderate/High differentiation,Bilateral,Laparoscopic surgery,Yes,4.8,172.9,1.5,722.2,6.3,0.5
+10,0,23.52,Male,55,25.6,Junior high and below,Yes,Yes,Yes,No,ICC-00002424,A,II-III,≤5 cm,Single,Poor differentiation,Right lobe,Open surgery,No,3.7,139.9,1.1,693.4,7.2,0.6
+11,0,23.82,Male,67,24.2,Senior high and above,No,Yes,No,No,ICC-00007912,B,II-III,>5 cm,Single,Moderate/High differentiation,Left lobe,Laparoscopic surgery,Yes,3.1,130.1,1.5,723,1.5,0.4
+12,0,23.52,Female,47,23,Senior high and above,No,Yes,No,No,ICC-00001520,B,II-III,≤5 cm,Single,Moderate/High differentiation,Bilateral,Laparoscopic surgery,No,3.4,157.4,1.7,708.2,4.4,0.7
+13,0,23.52,Female,59,24.5,Senior high and above,Yes,Yes,No,No,ICC-00001488,A,I,>5 cm,Single,Moderate/High differentiation,Left lobe,Laparoscopic surgery,No,1.2,136.5,0.7,703.9,3.9,0.4
+14,0,23.73,Female,67,22.4,Senior high and above,Yes,No,Yes,No,ICC-00002535,B,I,>5 cm,Single,Moderate/High differentiation,Left lobe,Open surgery,No,3.1,149.8,1.5,681.7,3.9,0.4
+15,0,23.09,Female,55,25.3,Senior high and above,Yes,No,No,No,ICC-00004582,B,II-III,>5 cm,Multiple,Moderate/High differentiation,Left lobe,Laparoscopic surgery,No,2.7,130.1,1.5,698.2,3.5,0.4
+16,0,23.14,Female,53,26,Senior high and above,No,Yes,Yes,Yes,ICC-00004811,A,I,≤5 cm,Single,Moderate/High differentiation,Right lobe,Open surgery,Yes,3,127.8,1.4,739.5,5.6,0.7
+17,0,23.49,Male,58,25.9,Senior high and above,Yes,Yes,No,No,ICC-00009279,B,I,≤5 cm,Single,Moderate/High differentiation,Bilateral,Open surgery,No,3.7,142.2,0.8,714.2,5.1,0.4
+18,0,23.36,Male,57,25.5,Senior high and above,Yes,Yes,No,No,ICC-00001434,A,II-III,≤5 cm,Single,Moderate/High differentiation,Right lobe,Open surgery,Yes,4.4,143.5,0.6,717.9,4.7,0.2
+19,0,23.75,Male,66,24.3,Senior high and above,Yes,Yes,No,No,ICC-00004257,A,II-III,≤5 cm,Multiple,Poor differentiation,Left lobe,Open surgery,Yes,3.3,163.8,0.8,724,4.4,0.4
+20,0,23.39,Female,66,25.6,Senior high and above,No,Yes,No,No,ICC-00009928,A,I,≤5 cm,Single,Moderate/High differentiation,Left lobe,Laparoscopic surgery,No,4.3,133.1,0.3,731.3,4.4,0.7
+21,0,23.24,Female,59,23.2,Junior high and below,Yes,No,Yes,Yes,ICC-00007873,B,I,≤5 cm,Single,Poor differentiation,Left lobe,Open surgery,No,1.7,155.7,0.6,682.7,5.8,0.7
+22,0,24,Male,52,24.3,Senior high and above,No,No,Yes,No,ICC-00004611,A,I,≤5 cm,Single,Moderate/High differentiation,Left lobe,Laparoscopic surgery,No,5.5,132.9,2.3,688.8,3.6,0.6
+23,0,23.59,Male,56,24,Senior high and above,No,No,Yes,Yes,ICC-00008359,A,I,≤5 cm,Single,Poor differentiation,Bilateral,Laparoscopic surgery,Yes,4.1,61.5,1.3,715,6,0.6
+24,0,23.68,Male,56,21,Senior high and above,No,Yes,Yes,Yes,ICC-00005557,A,I,>5 cm,Single,Moderate/High differentiation,Left lobe,Open surgery,No,4.3,177.1,1.9,689.9,2.1,0.5
+25,0,23.23,Female,67,26.1,Senior high and above,Yes,Yes,No,No,ICC-00001106,A,I,≤5 cm,Single,Moderate/High differentiation,Right lobe,Laparoscopic surgery,Yes,4,138.6,1.4,707,3.1,0.6
+26,0,23.5,Male,53,21.8,Junior high and below,No,No,No,No,ICC-00003615,A,I,≤5 cm,Multiple,Poor differentiation,Bilateral,Open surgery,No,5,160.3,1.6,759.6,3.6,0.5
+27,0,23.69,Male,60,24.6,Senior high and above,Yes,No,No,No,ICC-00007924,A,I,≤5 cm,Multiple,Moderate/High differentiation,Right lobe,Laparoscopic surgery,Yes,2.1,129.4,1.1,670.5,4.4,0.7
+28,0,23.31,Female,48,22.6,Senior high and above,Yes,Yes,Yes,Yes,ICC-00006574,B,II-III,≤5 cm,Single,Moderate/High differentiation,Bilateral,Open surgery,No,4.9,157.2,1.4,687.8,4.4,0.3
+29,0,23.77,Male,59,26.9,Senior high and above,Yes,No,No,Yes,ICC-00005552,B,I,≤5 cm,Multiple,Moderate/High differentiation,Right lobe,Open surgery,Yes,3.2,119.6,1.4,697.1,6,0.6
+30,0,23.48,Male,69,26,Junior high and below,No,Yes,No,No,ICC-00003547,B,I,>5 cm,Multiple,Moderate/High differentiation,Bilateral,Open surgery,No,4.2,122.9,1.4,708.1,0.8,0.4
+31,0,23.57,Male,70,23.5,Senior high and above,Yes,No,Yes,No,ICC-00004527,B,I,≤5 cm,Multiple,Moderate/High differentiation,Left lobe,Laparoscopic surgery,Yes,2.1,124,1.3,716.2,2.3,0.4
+32,0,23.48,Female,44,25.7,Junior high and below,No,No,No,No,ICC-00006514,A,I,>5 cm,Multiple,Moderate/High differentiation,Right lobe,Laparoscopic surgery,No,2.2,146.3,1.3,708.3,3.7,0.5
+33,0,24,Female,52,25.9,Junior high and below,Yes,Yes,Yes,Yes,ICC-00002674,A,II-III,≤5 cm,Multiple,Moderate/High differentiation,Left lobe,Laparoscopic surgery,No,3,117.5,1.5,690.3,4,0.5
+34,0,23.66,Female,57,21.8,Senior high and above,Yes,Yes,No,No,ICC-00002519,A,I,≤5 cm,Single,Poor differentiation,Right lobe,Open surgery,Yes,3.6,77,1.7,669.3,6.3,0.4
+35,0,23.34,Female,46,21.4,Senior high and above,Yes,No,No,Yes,ICC-00007224,B,I,≤5 cm,Multiple,Moderate/High differentiation,Left lobe,Open surgery,Yes,1.7,129.3,1.7,677.1,4.7,0.4
+36,0,23.91,Male,56,23.8,Senior high and above,Yes,Yes,No,No,ICC-00002584,A,I,>5 cm,Multiple,Moderate/High differentiation,Left lobe,Laparoscopic surgery,Yes,1,130.2,1.3,642.2,4.8,0.3
+37,0,23.29,Female,52,24.8,Senior high and above,Yes,Yes,No,Yes,ICC-00006881,A,I,≤5 cm,Single,Poor differentiation,Left lobe,Laparoscopic surgery,No,3.3,107.3,0.9,664.8,4.5,0.5
+38,0,23.72,Female,65,22.5,Junior high and below,No,Yes,Yes,No,ICC-00006635,B,II-III,>5 cm,Multiple,Moderate/High differentiation,Bilateral,Open surgery,No,2.8,119.6,0.4,733.3,3.1,0.3
+39,0,23.07,Male,50,23.5,Senior high and above,Yes,Yes,Yes,No,ICC-00005333,A,I,≤5 cm,Single,Moderate/High differentiation,Right lobe,Open surgery,No,4.8,110.1,1.8,727.5,2.9,0.2
+40,0,23.26,Male,60,22.4,Junior high and below,Yes,Yes,Yes,No,ICC-00001711,B,I,≤5 cm,Single,Moderate/High differentiation,Left lobe,Open surgery,Yes,2.6,119.6,2,727.6,4.2,0.4
+41,0,23.72,Male,59,24.1,Senior high and above,No,Yes,No,Yes,ICC-00008527,B,I,>5 cm,Single,Moderate/High differentiation,Bilateral,Open surgery,Yes,4.5,102.8,0.6,696,6.1,0.6
+42,0,23.88,Female,57,22.2,Senior high and above,Yes,No,No,No,ICC-00009785,A,I,≤5 cm,Single,Moderate/High differentiation,Left lobe,Laparoscopic surgery,Yes,3.1,124.8,1,696.3,6.1,0.7
+43,0,23.71,Male,73,23.8,Junior high and below,No,Yes,Yes,No,ICC-00003045,A,II-III,>5 cm,Multiple,Moderate/High differentiation,Left lobe,Open surgery,No,3.6,119.3,1.3,648.6,2.2,0.5
+44,0,23.62,Female,48,25.3,Junior high and below,No,Yes,Yes,No,ICC-00007201,A,II-III,≤5 cm,Single,Poor differentiation,Left lobe,Laparoscopic surgery,No,0.5,155,1.6,724.8,6.2,0.4
+45,0,23.57,Male,56,24.1,Junior high and below,No,Yes,No,No,ICC-00002291,A,I,>5 cm,Multiple,Moderate/High differentiation,Left lobe,Laparoscopic surgery,Yes,3.1,96.1,1.6,644.6,4.3,0.6
+46,0,23.22,Female,54,21.9,Senior high and above,Yes,Yes,No,Yes,ICC-00005803,A,I,>5 cm,Single,Poor differentiation,Left lobe,Laparoscopic surgery,No,2.4,150.9,2.1,778.8,2.3,0.6
+47,0,23.44,Male,46,23.2,Senior high and above,Yes,No,No,No,ICC-00006925,A,I,≤5 cm,Multiple,Moderate/High differentiation,Left lobe,Open surgery,No,2.1,134.5,1.3,718.4,5.2,0.5
+48,0,23.52,Female,62,24.1,Senior high and above,Yes,No,No,No,ICC-00004150,A,I,>5 cm,Single,Moderate/High differentiation,Left lobe,Open surgery,No,2,121.7,1.3,727.6,4.3,0.5
+49,0,23.98,Male,47,24.7,Junior high and below,No,Yes,Yes,Yes,ICC-00002139,B,II-III,≤5 cm,Single,Moderate/High differentiation,Bilateral,Open surgery,No,4.9,110.6,2,657.2,4.7,0.7
+50,0,23.76,Male,63,23,Senior high and above,No,Yes,No,No,ICC-00001750,A,I,>5 cm,Single,Moderate/High differentiation,Right lobe,Laparoscopic surgery,Yes,4.8,91.8,0.8,689,6.9,0.5
+51,0,23.13,Male,45,19.6,Junior high and below,No,Yes,No,Yes,ICC-00004733,A,I,≤5 cm,Multiple,Poor differentiation,Left lobe,Laparoscopic surgery,No,1.4,118,1.9,650.4,5,0.5
+52,0,23.76,Male,66,24.8,Senior high and above,No,No,No,No,ICC-00005741,B,I,>5 cm,Single,Moderate/High differentiation,Right lobe,Open surgery,No,1.7,112.2,1.3,735.7,4.4,0.5
+53,0,23.54,Female,58,21.6,Senior high and above,Yes,No,Yes,No,ICC-00002307,A,I,≤5 cm,Single,Moderate/High differentiation,Right lobe,Laparoscopic surgery,Yes,1.2,109.6,1.6,736.2,5.9,0.2
+54,0,23.46,Female,69,24.7,Junior high and below,Yes,No,No,No,ICC-00004814,B,I,≤5 cm,Single,Moderate/High differentiation,Left lobe,Open surgery,No,2,100.4,1,709.7,2.8,0.5
+55,0,23.84,Female,55,23.6,Senior high and above,No,Yes,Yes,No,ICC-00002654,A,II-III,≤5 cm,Multiple,Poor differentiation,Left lobe,Laparoscopic surgery,Yes,3.9,136.1,1.5,664.6,2.9,0.5
+56,0,23.97,Male,65,25.2,Senior high and above,No,No,No,No,ICC-00007227,B,II-III,≤5 cm,Multiple,Poor differentiation,Right lobe,Laparoscopic surgery,No,3,128.7,0.8,687,5.2,0.5
+57,0,23.94,Male,63,23,Senior high and above,Yes,No,No,No,ICC-00005554,B,II-III,≤5 cm,Single,Moderate/High differentiation,Left lobe,Laparoscopic surgery,No,2.4,130,1.4,759.9,5.9,0.5
+58,0,23.41,Female,46,25,Senior high and above,No,No,No,No,ICC-00008428,A,I,≤5 cm,Single,Moderate/High differentiation,Left lobe,Open surgery,No,3.7,128.3,1.6,733.9,4.7,0.3
+59,0,23.57,Male,37,23.7,Senior high and above,No,No,No,No,ICC-00006977,B,I,>5 cm,Multiple,Moderate/High differentiation,Right lobe,Open surgery,Yes,3.3,95.1,1.3,672.8,4.7,0.4
+60,0,23.76,Female,67,24.3,Senior high and above,No,Yes,No,No,ICC-00003664,A,II-III,>5 cm,Single,Poor differentiation,Bilateral,Laparoscopic surgery,Yes,3.8,128.5,1.4,698.7,5.6,0.6
+61,0,23.95,Male,60,26.8,Junior high and below,No,No,Yes,No,ICC-00007065,A,I,>5 cm,Single,Moderate/High differentiation,Right lobe,Laparoscopic surgery,No,4,130.1,1.7,710.4,4.4,0.5
+62,0,23.52,Male,54,22,Senior high and above,No,Yes,Yes,Yes,ICC-00006820,B,I,≤5 cm,Single,Poor differentiation,Bilateral,Open surgery,No,5.1,156.4,1.7,675.1,4.4,0.5
+63,0,23.6,Male,55,23.6,Senior high and above,No,No,No,No,ICC-00004432,B,I,>5 cm,Single,Poor differentiation,Bilateral,Open surgery,Yes,4.3,142,1.7,719.6,4.4,0.5
+64,0,23.33,Female,58,24.3,Senior high and above,Yes,No,No,Yes,ICC-00005374,A,I,≤5 cm,Multiple,Moderate/High differentiation,Right lobe,Laparoscopic surgery,No,2.3,130.2,0.9,674.6,2.7,0.4
+65,0,23.3,Female,55,25.3,Senior high and above,Yes,No,No,No,ICC-00002169,B,I,≤5 cm,Single,Moderate/High differentiation,Right lobe,Laparoscopic surgery,No,3.8,143.5,1.2,686.6,3.7,0.6
+66,0,23.9,Female,48,23.3,Senior high and above,No,No,Yes,Yes,ICC-00003803,B,I,>5 cm,Multiple,Poor differentiation,Left lobe,Laparoscopic surgery,No,2.5,116.7,1.4,741.3,1.5,0.5
+67,0,24,Female,51,20.6,Senior high and above,Yes,Yes,No,Yes,ICC-00009751,B,I,>5 cm,Multiple,Moderate/High differentiation,Right lobe,Open surgery,No,2.5,148,1.5,698.4,2.7,0.5
+68,0,23.64,Female,61,23.2,Senior high and above,No,Yes,No,No,ICC-00005010,A,I,≤5 cm,Multiple,Moderate/High differentiation,Right lobe,Laparoscopic surgery,No,2.7,68.4,1.6,722.3,6.2,0.6
+69,0,23.96,Male,60,24.5,Senior high and above,Yes,No,Yes,No,ICC-00003677,A,I,≤5 cm,Single,Moderate/High differentiation,Right lobe,Open surgery,No,2.9,177.5,1.2,750.8,4.3,0.5
+70,0,23.77,Female,57,22.7,Senior high and above,No,No,No,No,ICC-00008573,A,I,>5 cm,Single,Moderate/High differentiation,Left lobe,Laparoscopic surgery,No,3.4,130.1,1.3,708.8,4.4,0.5
+71,0,23.47,Male,41,22.6,Senior high and above,No,Yes,No,Yes,ICC-00007216,A,I,≤5 cm,Single,Moderate/High differentiation,Right lobe,Open surgery,No,1.9,85.6,1.3,617.4,4.4,0.3
+72,0,23.77,Male,61,22.1,Senior high and above,No,No,Yes,Yes,ICC-00005422,A,I,>5 cm,Single,Poor differentiation,Bilateral,Open surgery,No,3.6,129,1.3,679.9,3.2,0.5
+73,0,24,Male,54,24.5,Senior high and above,Yes,No,No,No,ICC-00004598,B,I,>5 cm,Single,Moderate/High differentiation,Left lobe,Laparoscopic surgery,No,4.6,95.7,1.6,688.9,2.6,0.5
+74,0,23.65,Female,54,22.6,Junior high and below,No,No,No,Yes,ICC-00006313,A,I,>5 cm,Single,Moderate/High differentiation,Left lobe,Laparoscopic surgery,Yes,3.8,159,1.2,704.5,3.4,0.2
+75,0,24,Female,49,23.3,Senior high and above,No,No,No,No,ICC-00001916,B,I,≤5 cm,Multiple,Poor differentiation,Right lobe,Laparoscopic surgery,No,3.5,181.5,1.6,705,3.6,0.2
+76,0,22.87,Male,41,22.9,Senior high and above,No,Yes,No,No,ICC-00004752,A,II-III,>5 cm,Single,Poor differentiation,Left lobe,Laparoscopic surgery,No,3.1,141,1.9,709.6,4.6,0.6
+77,0,23.91,Male,57,22.1,Junior high and below,No,No,Yes,Yes,ICC-00001525,A,II-III,≤5 cm,Single,Poor differentiation,Right lobe,Laparoscopic surgery,No,3.3,93.6,1.5,711.8,6.6,0.3
+78,0,23.69,Male,46,23.3,Junior high and below,No,No,No,No,ICC-00006168,A,I,≤5 cm,Multiple,Moderate/High differentiation,Right lobe,Laparoscopic surgery,No,2.6,169.5,1.7,707.3,3.8,0.3
+79,0,23.57,Male,59,24.3,Junior high and below,No,No,No,Yes,ICC-00007572,B,I,>5 cm,Single,Moderate/High differentiation,Right lobe,Open surgery,No,4.7,99.9,1.4,676,3.9,0.5
+80,0,23.69,Male,61,23.9,Junior high and below,No,No,No,Yes,ICC-00005386,B,I,>5 cm,Single,Moderate/High differentiation,Right lobe,Laparoscopic surgery,No,2.2,141.7,1.9,669.9,5.8,0.6
+81,0,23.06,Male,61,23.7,Senior high and above,No,Yes,Yes,No,ICC-00002084,A,II-III,≤5 cm,Single,Moderate/High differentiation,Left lobe,Open surgery,No,3,145,1.5,658.8,8.3,0.6
+82,0,23.59,Female,64,22.5,Senior high and above,No,Yes,Yes,Yes,ICC-00004456,A,II-III,≤5 cm,Single,Moderate/High differentiation,Left lobe,Laparoscopic surgery,No,1.5,137.6,2.2,706.5,2.8,0.3
+83,0,23.77,Female,58,23.9,Senior high and above,No,No,No,Yes,ICC-00006155,A,II-III,>5 cm,Multiple,Moderate/High differentiation,Left lobe,Laparoscopic surgery,Yes,2.3,157.8,1.7,685,4.3,0.4
+84,0,24,Female,58,23.8,Senior high and above,No,Yes,No,Yes,ICC-00004483,B,I,≤5 cm,Multiple,Poor differentiation,Right lobe,Laparoscopic surgery,No,0.6,133.7,1.1,720,6.3,0.4
+85,0,23.5,Female,54,24.7,Junior high and below,No,No,Yes,No,ICC-00009179,B,II-III,≤5 cm,Multiple,Poor differentiation,Right lobe,Laparoscopic surgery,No,4.5,141.6,1.5,743.1,5.4,0.4
+86,0,23.42,Male,49,21.7,Senior high and above,Yes,No,Yes,No,ICC-00007482,B,I,≤5 cm,Multiple,Moderate/High differentiation,Right lobe,Open surgery,Yes,3.3,128.8,1.3,711.6,3.7,0.5
+87,0,23.51,Female,64,22.3,Junior high and below,Yes,No,No,No,ICC-00008517,B,I,>5 cm,Multiple,Moderate/High differentiation,Right lobe,Laparoscopic surgery,No,3.1,128.2,1.6,697.3,3.3,0.2
+88,0,23.93,Male,50,24.3,Junior high and below,No,No,No,Yes,ICC-00003340,B,II-III,>5 cm,Single,Moderate/High differentiation,Right lobe,Laparoscopic surgery,No,4.3,121.9,1.3,750.9,3,0.5
+89,0,23.76,Female,59,25.3,Junior high and below,No,Yes,No,Yes,ICC-00005339,B,I,>5 cm,Single,Moderate/High differentiation,Left lobe,Laparoscopic surgery,No,2.5,130,0.9,722.5,3.7,0.5
+90,0,23.5,Female,69,23.8,Senior high and above,Yes,No,No,No,ICC-00003287,A,I,≤5 cm,Single,Moderate/High differentiation,Right lobe,Laparoscopic surgery,No,3.5,159.9,1,770.9,5.1,0.4
+91,0,23.81,Female,69,23.7,Junior high and below,No,No,No,No,ICC-00005040,A,I,≤5 cm,Single,Moderate/High differentiation,Bilateral,Laparoscopic surgery,Yes,3,151.6,1.5,661.2,4.7,0.6
+92,0,23.69,Male,46,23.3,Senior high and above,No,No,No,No,ICC-00009830,A,I,≤5 cm,Single,Moderate/High differentiation,Left lobe,Laparoscopic surgery,No,4.2,147.5,2.1,711.2,3.6,0.4
+93,0,23.95,Male,64,24.8,Senior high and above,No,No,No,No,ICC-00005304,B,I,≤5 cm,Single,Moderate/High differentiation,Bilateral,Open surgery,No,3.5,123.1,0.3,756.6,5.4,0.3
+94,0,23.45,Male,63,26.6,Senior high and above,No,Yes,No,Yes,ICC-00008019,B,I,≤5 cm,Single,Moderate/High differentiation,Bilateral,Open surgery,No,3.3,167,1.3,683.2,2.8,0.6
+95,0,23.56,Male,57,23.7,Senior high and above,No,No,Yes,Yes,ICC-00007543,B,I,≤5 cm,Single,Moderate/High differentiation,Bilateral,Laparoscopic surgery,No,1.7,103.9,1.8,676.9,6.3,0.7
+96,0,23.54,Male,68,22.7,Senior high and above,Yes,No,No,Yes,ICC-00006930,A,I,≤5 cm,Single,Poor differentiation,Bilateral,Laparoscopic surgery,No,4.3,134.1,2,707.6,6.3,0.5
+97,0,23.22,Male,68,23.4,Junior high and below,No,Yes,No,No,ICC-00004593,B,II-III,≤5 cm,Single,Moderate/High differentiation,Left lobe,Open surgery,No,2.3,98,2.1,709.2,4.3,0.5
+98,0,23.75,Female,52,24,Junior high and below,Yes,Yes,No,No,ICC-00003266,B,II-III,≤5 cm,Multiple,Moderate/High differentiation,Right lobe,Open surgery,Yes,3.5,127.1,1.5,734.9,5.3,0.8
+99,0,23.74,Female,65,24.4,Senior high and above,No,Yes,No,Yes,ICC-00009348,A,I,≤5 cm,Single,Moderate/High differentiation,Left lobe,Laparoscopic surgery,No,3.1,111.6,1.7,668.9,3.3,0.3
+100,1,12,Female,56,25.2,Senior high and above,Yes,Yes,No,Yes,ICC-00009085,A,II-III,>5 cm,Multiple,Poor differentiation,Bilateral,Laparoscopic surgery,Yes,3.3,153.4,1.2,691.9,1.6,0.5
+101,1,12,Female,41,24.8,Senior high and above,No,No,No,No,ICC-00002489,B,I,>5 cm,Single,Moderate/High differentiation,Right lobe,Laparoscopic surgery,Yes,2.3,122.9,2.4,727,3.4,0.6
+102,1,11.42,Male,42,25.1,Junior high and below,No,Yes,No,Yes,ICC-00001771,A,II-III,≤5 cm,Single,Poor differentiation,Bilateral,Open surgery,Yes,4.2,163.1,1.8,705.5,2.7,0.3
+103,1,11.52,Male,55,21.3,Senior high and above,Yes,Yes,No,No,ICC-00002796,B,I,≤5 cm,Single,Poor differentiation,Left lobe,Laparoscopic surgery,No,2.8,94.6,2,670.1,4.6,0.5
+104,1,11.58,Female,65,24.1,Senior high and above,No,No,No,No,ICC-00003504,A,II-III,≤5 cm,Multiple,Poor differentiation,Right lobe,Laparoscopic surgery,Yes,3.1,130.6,1.3,714.2,4.8,0.6
+105,1,11.57,Female,47,19.9,Junior high and below,No,No,No,Yes,ICC-00003621,A,I,≤5 cm,Single,Moderate/High differentiation,Bilateral,Laparoscopic surgery,Yes,5.2,75.7,1.5,662.3,1.9,0.5
+106,1,12,Female,58,22.6,Senior high and above,Yes,Yes,No,No,ICC-00007916,A,II-III,≤5 cm,Multiple,Moderate/High differentiation,Right lobe,Laparoscopic surgery,No,5.1,101.4,1.8,774.8,3.8,0.6
+107,1,11.36,Female,59,24,Senior high and above,No,No,Yes,Yes,ICC-00002040,A,II-III,>5 cm,Single,Moderate/High differentiation,Bilateral,Laparoscopic surgery,Yes,4.4,150.5,0.7,727.7,2.7,0.5
+108,1,11.42,Male,63,22.6,Senior high and above,Yes,Yes,Yes,No,ICC-00007304,A,I,>5 cm,Single,Poor differentiation,Right lobe,Open surgery,Yes,4.3,178.4,1.4,686.3,3.2,0.4
+109,1,12,Male,47,24.1,Senior high and above,Yes,No,Yes,Yes,ICC-00007252,B,I,>5 cm,Multiple,Moderate/High differentiation,Bilateral,Laparoscopic surgery,Yes,6.2,150.9,0.7,702.8,3,0.3
+110,1,10.91,Female,50,22.8,Senior high and above,Yes,Yes,Yes,No,ICC-00008668,A,II-III,≤5 cm,Single,Poor differentiation,Left lobe,Laparoscopic surgery,Yes,3.2,132.6,1.7,778.6,2.8,0.6
+111,1,11.72,Male,60,23.6,Senior high and above,No,No,No,Yes,ICC-00009669,B,II-III,>5 cm,Single,Moderate/High differentiation,Left lobe,Open surgery,Yes,3.5,148.2,1.1,676.4,2.9,0.6
+112,1,11.64,Female,73,22,Senior high and above,Yes,Yes,No,No,ICC-00005119,A,II-III,≤5 cm,Single,Moderate/High differentiation,Left lobe,Open surgery,Yes,5.7,116.1,2.4,623.2,5.3,0.7
+113,1,11.38,Male,56,22.7,Junior high and below,No,No,No,No,ICC-00001188,A,II-III,>5 cm,Single,Poor differentiation,Bilateral,Laparoscopic surgery,Yes,4.3,200.9,2.4,736.2,1.5,0.6
+114,1,12,Male,63,24.2,Junior high and below,No,Yes,No,No,ICC-00002876,A,I,≤5 cm,Single,Moderate/High differentiation,Right lobe,Open surgery,Yes,4.3,148.5,1.4,767,2.5,0.8
+115,1,11.18,Male,52,22.5,Junior high and below,Yes,No,No,No,ICC-00009797,A,I,>5 cm,Single,Poor differentiation,Right lobe,Open surgery,Yes,3.5,150.6,1.8,773.7,5.2,0.7
+116,1,11.26,Male,55,25,Junior high and below,Yes,No,No,No,ICC-00005371,B,I,≤5 cm,Single,Poor differentiation,Right lobe,Open surgery,Yes,5.4,175.6,2,694.5,2,0.6
+117,1,11.82,Female,59,24.1,Junior high and below,Yes,Yes,Yes,Yes,ICC-00006573,A,II-III,≤5 cm,Single,Poor differentiation,Left lobe,Laparoscopic surgery,No,5.9,202.2,1.5,705.9,3.2,0.4
+118,1,11.58,Female,48,24.1,Senior high and above,No,No,No,Yes,ICC-00002827,A,II-III,≤5 cm,Multiple,Poor differentiation,Bilateral,Laparoscopic surgery,Yes,5.6,143.5,1.5,665.7,5,0.3
+119,1,11.4,Female,56,24.6,Senior high and above,No,No,No,Yes,ICC-00005808,A,I,≤5 cm,Single,Poor differentiation,Left lobe,Open surgery,Yes,2,150.5,1.5,757,5,0.5
+120,1,11.64,Male,44,22.3,Senior high and above,No,No,No,No,ICC-00008123,B,I,≤5 cm,Multiple,Poor differentiation,Right lobe,Open surgery,Yes,4,184.4,1.4,650.6,3.6,0.4
+121,1,11.64,Male,60,24,Junior high and below,No,Yes,Yes,Yes,ICC-00003591,B,II-III,>5 cm,Single,Poor differentiation,Left lobe,Open surgery,Yes,3.6,104.7,1.8,716.3,2.4,0.6
+122,1,11.93,Female,53,26,Junior high and below,No,Yes,No,Yes,ICC-00008433,A,II-III,>5 cm,Multiple,Moderate/High differentiation,Left lobe,Open surgery,Yes,3.2,155.7,2.1,752.6,2.7,0.4
+123,1,11.91,Male,57,24,Senior high and above,No,Yes,No,Yes,ICC-00001053,B,I,≤5 cm,Single,Moderate/High differentiation,Right lobe,Laparoscopic surgery,Yes,1.8,167.2,1.9,696.1,3.2,0.6
+124,1,12,Female,59,24.2,Senior high and above,Yes,No,Yes,Yes,ICC-00005315,A,I,>5 cm,Multiple,Poor differentiation,Left lobe,Laparoscopic surgery,Yes,3.8,150.5,0.6,720.2,1.1,0.9
+125,1,11.66,Male,63,20.7,Senior high and above,No,Yes,No,Yes,ICC-00009201,B,I,≤5 cm,Single,Moderate/High differentiation,Left lobe,Open surgery,No,3.6,166.3,2.1,715.8,4.9,0.4
+126,1,11.58,Female,58,23.1,Junior high and below,Yes,Yes,No,No,ICC-00003927,A,II-III,≤5 cm,Single,Poor differentiation,Left lobe,Open surgery,No,4.6,167.2,1.6,691.7,1.9,0.2
+127,1,11.43,Male,48,23.9,Senior high and above,Yes,No,No,No,ICC-00009317,A,I,≤5 cm,Multiple,Poor differentiation,Left lobe,Laparoscopic surgery,No,4.4,117.9,2.1,708.6,3.8,0.4
+128,1,11.12,Male,61,19.4,Senior high and above,No,Yes,No,Yes,ICC-00002743,B,I,>5 cm,Single,Poor differentiation,Bilateral,Laparoscopic surgery,Yes,5.7,143.9,1.7,731.9,5.2,0.5
+129,1,8.26,Male,60,24,Senior high and above,No,No,Yes,No,ICC-00005889,B,I,≤5 cm,Single,Poor differentiation,Right lobe,Open surgery,No,3.3,147.9,1.5,749.6,3.3,0.5
+130,1,11.8,Male,61,24.7,Junior high and below,No,No,No,No,ICC-00004258,B,II-III,≤5 cm,Single,Poor differentiation,Right lobe,Open surgery,Yes,4.2,100.5,2.3,701.5,3.1,0.4
+131,1,10.7,Male,59,24.1,Senior high and above,Yes,Yes,No,No,ICC-00007126,B,I,≤5 cm,Single,Poor differentiation,Left lobe,Open surgery,Yes,3.5,143.5,1.3,779.5,3.8,0.4
+132,1,11.37,Male,58,25.6,Junior high and below,No,No,No,No,ICC-00003646,B,I,>5 cm,Multiple,Poor differentiation,Left lobe,Open surgery,Yes,4.9,137,0.9,656,2.5,0.3
+133,1,11.53,Female,53,26.4,Junior high and below,Yes,No,No,No,ICC-00009837,A,II-III,>5 cm,Multiple,Poor differentiation,Right lobe,Open surgery,Yes,5,159.1,1.6,731.9,4.4,0.6
+134,1,8.51,Female,51,24.9,Senior high and above,No,No,Yes,No,ICC-00009689,B,I,>5 cm,Single,Poor differentiation,Left lobe,Laparoscopic surgery,No,4.1,185.6,1.3,740.3,3.6,0.5
+135,1,11.14,Female,65,23.4,Junior high and below,No,No,Yes,Yes,ICC-00001009,A,I,>5 cm,Single,Poor differentiation,Right lobe,Laparoscopic surgery,No,3.1,150.6,1.4,763.9,5,0.4
+136,1,11.68,Male,57,24.8,Senior high and above,No,No,No,Yes,ICC-00006310,A,I,>5 cm,Multiple,Poor differentiation,Left lobe,Laparoscopic surgery,Yes,5.7,171.9,2.5,690.3,4.2,0.5
+137,1,9.8,Female,65,24,Senior high and above,No,No,No,Yes,ICC-00009005,B,II-III,>5 cm,Multiple,Poor differentiation,Left lobe,Open surgery,No,3.2,180.5,1.7,729.5,3.3,0.5
+138,1,10.07,Male,67,26.6,Senior high and above,Yes,No,Yes,No,ICC-00001319,B,II-III,>5 cm,Single,Poor differentiation,Right lobe,Open surgery,Yes,5.1,165.4,1.8,679.9,3.5,0.6
+139,1,11.25,Male,49,24.1,Junior high and below,No,Yes,Yes,Yes,ICC-00002832,B,I,>5 cm,Single,Poor differentiation,Right lobe,Open surgery,Yes,4.5,99,0.6,764.3,3.7,0.4
+140,1,11.04,Male,48,24.9,Senior high and above,No,No,Yes,No,ICC-00006947,B,II-III,>5 cm,Single,Poor differentiation,Right lobe,Open surgery,No,3.1,144.9,1.6,742.5,5.9,0.2
+141,1,11.06,Male,66,26.2,Junior high and below,Yes,No,No,No,ICC-00006038,A,II-III,≤5 cm,Single,Poor differentiation,Right lobe,Laparoscopic surgery,No,3.3,174.9,1.5,710.8,4.2,0.2
+142,1,12,Male,63,22.6,Senior high and above,Yes,Yes,No,No,ICC-00004923,A,I,>5 cm,Single,Moderate/High differentiation,Bilateral,Laparoscopic surgery,Yes,5.3,189,1.2,716.4,5.8,0.3
+143,1,11.27,Male,44,26.4,Junior high and below,No,Yes,No,No,ICC-00001949,B,II-III,>5 cm,Single,Poor differentiation,Left lobe,Open surgery,No,5.2,137.9,0.9,743.5,4.4,0.5
+144,1,10.83,Female,56,24,Junior high and below,No,Yes,No,No,ICC-00004946,B,II-III,>5 cm,Multiple,Moderate/High differentiation,Bilateral,Open surgery,Yes,5.3,171.6,1.2,697.1,6.3,0.5
+145,1,11.01,Male,72,24,Senior high and above,No,No,No,Yes,ICC-00002290,A,II-III,>5 cm,Single,Poor differentiation,Right lobe,Laparoscopic surgery,Yes,2.8,174.5,1.2,731,4.3,0.7
+146,1,11.96,Male,65,24,Junior high and below,Yes,No,No,No,ICC-00002403,B,I,≤5 cm,Multiple,Moderate/High differentiation,Right lobe,Open surgery,Yes,2.2,150.6,1.4,684.5,3.8,0.4
+147,1,11.41,Female,50,24.2,Junior high and below,No,No,No,No,ICC-00008962,B,II-III,>5 cm,Single,Poor differentiation,Right lobe,Laparoscopic surgery,Yes,2.8,150.6,0.8,693.2,2.6,0.7
+148,1,10.68,Female,54,24.8,Junior high and below,No,Yes,No,No,ICC-00002133,B,I,≤5 cm,Multiple,Poor differentiation,Right lobe,Open surgery,Yes,4.7,144.3,1.5,746.1,2.6,0.3
+149,1,11.94,Female,58,24.5,Senior high and above,No,Yes,No,Yes,ICC-00009727,B,I,>5 cm,Single,Poor differentiation,Left lobe,Laparoscopic surgery,Yes,5.1,120.6,1.4,672.5,4.8,0.6
+150,1,11.58,Male,56,26.3,Junior high and below,Yes,Yes,No,No,ICC-00003060,B,II-III,>5 cm,Single,Moderate/High differentiation,Left lobe,Laparoscopic surgery,Yes,3.3,206.3,1.3,722.5,5,0.9
+151,1,11.01,Female,61,24.1,Senior high and above,Yes,No,No,No,ICC-00003103,B,II-III,≤5 cm,Single,Poor differentiation,Left lobe,Open surgery,Yes,2.9,152.9,1.4,736.4,3,0.5
+152,1,11.75,Male,51,22.3,Junior high and below,Yes,Yes,Yes,No,ICC-00008787,B,II-III,≤5 cm,Single,Moderate/High differentiation,Left lobe,Open surgery,Yes,3.1,110.6,0.8,674.5,2.9,0.5
+153,1,11.49,Male,49,23.1,Senior high and above,Yes,No,Yes,No,ICC-00003705,B,II-III,≤5 cm,Single,Poor differentiation,Left lobe,Open surgery,Yes,5.2,138.5,1.7,725.8,3.4,0.5
+154,1,11.82,Female,53,24,Senior high and above,No,Yes,No,Yes,ICC-00005342,B,II-III,>5 cm,Multiple,Moderate/High differentiation,Bilateral,Laparoscopic surgery,No,3.1,193.2,1.6,727.7,4.5,0.6
+155,1,12,Male,62,19.1,Senior high and above,Yes,No,Yes,No,ICC-00009645,A,II-III,>5 cm,Multiple,Moderate/High differentiation,Right lobe,Laparoscopic surgery,No,6.9,160.4,0.8,669.4,4.2,0.5
+156,1,8.96,Male,44,24,Senior high and above,Yes,No,No,No,ICC-00007932,B,II-III,>5 cm,Single,Poor differentiation,Right lobe,Laparoscopic surgery,No,5,166.6,2.1,724.1,2.9,0.5
+157,1,7,Female,62,22.9,Senior high and above,No,No,No,No,ICC-00004470,B,II-III,≤5 cm,Single,Poor differentiation,Left lobe,Open surgery,No,4.6,196.3,2,726.9,3.6,0.7
+158,1,11.98,Female,52,27.7,Junior high and below,Yes,Yes,No,No,ICC-00009835,A,II-III,>5 cm,Single,Moderate/High differentiation,Left lobe,Laparoscopic surgery,Yes,5,128,2.7,702.6,1.7,0.5
+159,1,9.51,Female,57,20.2,Senior high and above,Yes,No,No,No,ICC-00004295,B,II-III,>5 cm,Single,Poor differentiation,Left lobe,Laparoscopic surgery,Yes,2.5,150.6,1.1,761.2,3.4,0.7
+160,1,11.98,Male,61,25,Junior high and below,No,No,Yes,Yes,ICC-00006107,A,II-III,>5 cm,Multiple,Moderate/High differentiation,Right lobe,Laparoscopic surgery,Yes,2.6,114.1,0.7,700,1.9,0.5
+161,1,11.91,Male,54,24.1,Senior high and above,No,No,No,Yes,ICC-00007537,A,I,>5 cm,Multiple,Poor differentiation,Left lobe,Open surgery,Yes,3.9,185.4,1.5,686.5,2.8,0.6
+162,1,11.66,Male,55,22.2,Senior high and above,No,No,Yes,No,ICC-00007118,A,II-III,≤5 cm,Single,Poor differentiation,Bilateral,Laparoscopic surgery,Yes,6,140.5,1.4,749.6,2.8,0.5
+163,1,12,Male,54,24.9,Senior high and above,No,No,No,No,ICC-00008177,B,II-III,>5 cm,Single,Moderate/High differentiation,Right lobe,Laparoscopic surgery,Yes,4,167.9,0.9,768.2,4.1,0.6
+164,1,11.02,Female,42,25.5,Senior high and above,No,No,Yes,Yes,ICC-00009479,B,I,≤5 cm,Single,Poor differentiation,Left lobe,Laparoscopic surgery,Yes,3.4,184.4,1.5,694.9,1.1,0.8
+165,1,10.99,Male,59,22,Senior high and above,No,Yes,No,No,ICC-00008397,B,I,≤5 cm,Multiple,Poor differentiation,Left lobe,Laparoscopic surgery,Yes,4.8,141.7,1.9,760.3,3.3,0.6
+166,1,11.66,Male,51,29,Senior high and above,Yes,No,No,Yes,ICC-00002982,B,I,>5 cm,Multiple,Moderate/High differentiation,Left lobe,Open surgery,No,3.6,151.3,0.8,672.8,4.7,0.2
+167,1,11.62,Female,49,23.1,Senior high and above,Yes,No,No,Yes,ICC-00005061,A,II-III,≤5 cm,Single,Moderate/High differentiation,Right lobe,Laparoscopic surgery,No,3.2,130.3,0.9,704.7,4.5,0.4
+168,1,12,Male,50,23.6,Junior high and below,No,Yes,No,No,ICC-00004681,B,I,≤5 cm,Multiple,Moderate/High differentiation,Bilateral,Open surgery,Yes,6.8,175.5,0.3,739.5,5,0.4
+169,1,12,Male,65,23.9,Junior high and below,No,Yes,No,No,ICC-00002049,B,II-III,>5 cm,Single,Moderate/High differentiation,Right lobe,Open surgery,Yes,2.8,143.5,0.6,716,2.1,0.5
+170,1,11.42,Male,66,25.5,Senior high and above,No,No,Yes,No,ICC-00006539,B,I,≤5 cm,Multiple,Poor differentiation,Left lobe,Open surgery,Yes,2.4,150,1.1,700.8,1.2,0.3
+171,1,12,Female,47,24.4,Junior high and below,Yes,No,Yes,No,ICC-00001344,B,II-III,>5 cm,Single,Moderate/High differentiation,Right lobe,Laparoscopic surgery,Yes,2.5,142.8,1.6,787.8,4.5,0.3
+172,1,11.12,Male,55,22.4,Senior high and above,Yes,Yes,Yes,No,ICC-00004770,A,II-III,>5 cm,Single,Poor differentiation,Right lobe,Laparoscopic surgery,No,1.8,136.6,1,779.3,3.4,0.8
+173,1,11.68,Male,55,24,Senior high and above,No,No,Yes,No,ICC-00004608,B,II-III,>5 cm,Multiple,Moderate/High differentiation,Left lobe,Laparoscopic surgery,No,3.4,169.7,1.7,687.5,4.2,0.5
+174,1,11.57,Female,58,22.6,Senior high and above,Yes,No,No,No,ICC-00001117,B,I,>5 cm,Single,Moderate/High differentiation,Right lobe,Open surgery,Yes,3,121.1,1.1,692.5,7,0.3
+175,1,11.96,Female,56,27.1,Senior high and above,No,Yes,Yes,No,ICC-00002163,B,II-III,≤5 cm,Single,Moderate/High differentiation,Left lobe,Laparoscopic surgery,Yes,3.8,100.2,1.5,727.2,4.2,0.4
+176,1,11.08,Male,77,24.1,Junior high and below,Yes,No,No,No,ICC-00001964,A,II-III,>5 cm,Multiple,Poor differentiation,Left lobe,Laparoscopic surgery,Yes,4.4,155.5,1.3,726.9,3.8,0.4
+177,1,11.16,Female,58,24.2,Junior high and below,No,No,No,No,ICC-00004750,B,II-III,>5 cm,Multiple,Poor differentiation,Bilateral,Open surgery,No,4.8,129.7,1.4,725.6,4.4,0.5
+178,1,10.85,Female,62,24.5,Senior high and above,Yes,No,No,Yes,ICC-00002104,B,II-III,>5 cm,Single,Poor differentiation,Bilateral,Laparoscopic surgery,No,3.6,150.6,1.3,752.8,4.7,0.7
+179,1,11.8,Female,62,25.2,Senior high and above,No,No,No,No,ICC-00001514,A,I,≤5 cm,Multiple,Poor differentiation,Left lobe,Laparoscopic surgery,Yes,3.1,106.5,1.4,696.9,2.7,0.3
+180,1,11.28,Male,54,25.6,Junior high and below,No,No,No,No,ICC-00006413,B,II-III,>5 cm,Multiple,Poor differentiation,Right lobe,Open surgery,Yes,4.8,133.5,1.5,752.5,5.3,0.4
+181,1,8.38,Male,56,23.9,Senior high and above,Yes,Yes,No,Yes,ICC-00002160,B,I,>5 cm,Multiple,Poor differentiation,Left lobe,Laparoscopic surgery,No,3.6,176.9,1.2,752.7,3.1,0.5
+182,1,11.05,Female,47,24.1,Junior high and below,No,No,No,Yes,ICC-00009423,B,II-III,>5 cm,Multiple,Poor differentiation,Left lobe,Laparoscopic surgery,No,3.9,157.2,0.9,748.5,2.6,0.7
+183,1,11.33,Female,52,24.1,Junior high and below,No,Yes,Yes,No,ICC-00004899,B,II-III,>5 cm,Single,Poor differentiation,Bilateral,Laparoscopic surgery,No,4.8,146.1,1.7,733,2.8,0.5
+184,1,10.64,Female,62,26.5,Senior high and above,Yes,No,No,No,ICC-00005562,B,II-III,>5 cm,Single,Poor differentiation,Left lobe,Open surgery,No,2,166.1,1.1,732.5,2.3,0.5
+185,1,12,Female,51,24.1,Senior high and above,Yes,No,No,No,ICC-00008953,B,I,>5 cm,Single,Moderate/High differentiation,Right lobe,Open surgery,Yes,3.9,205.1,1.2,730,3.1,0.3
+186,1,10.99,Male,70,25.7,Junior high and below,No,Yes,Yes,No,ICC-00004510,B,II-III,>5 cm,Single,Poor differentiation,Left lobe,Open surgery,No,1.9,166.6,1.8,734.4,3,0.7

@@ -1,0 +1,29 @@
+== favorable_a
+1 files -> <repo>/screen/out with 1 workers
+  HIT tier 1: <repo>/screen/favorable_a.csv
+[   98.7s] 1/1 tier 1=1
+== favorable_b
+1 files -> <repo>/screen/out with 1 workers
+[  125.9s] 1/1 clean=1
+== favorable_c
+1 files -> <repo>/screen/out with 1 workers
+[  139.8s] 1/1 clean=1
+== unfavorable_a
+1 files -> <repo>/screen/out with 1 workers
+[  128.0s] 1/1 clean=1
+== unfavorable_b
+1 files -> <repo>/screen/out with 1 workers
+[  139.4s] 1/1 clean=1
+== unfavorable_c
+1 files -> <repo>/screen/out with 1 workers
+[  129.4s] 1/1 clean=1
+== allrows_a
+1 files -> <repo>/screen/out with 1 workers
+  HIT tier 1: <repo>/screen/allrows_a.csv
+[   93.2s] 1/1 tier 1=1
+== allrows_b
+1 files -> <repo>/screen/out with 1 workers
+[  122.8s] 1/1 clean=1
+== allrows_c
+1 files -> <repo>/screen/out with 1 workers
+[  102.1s] 1/1 clean=1
