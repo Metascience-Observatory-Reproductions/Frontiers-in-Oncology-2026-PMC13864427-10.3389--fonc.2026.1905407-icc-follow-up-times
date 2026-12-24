@@ -72,7 +72,7 @@ print("Time(month), favorable group, sheet rows 2-99:")
 print("  np.random.seed(42); np.random.normal(23.6596, 0.3, 98), draws 0-97; capped at 24; 2 decimals")
 print(f"  {t_ok} of 98 reproduced ({t_ok - t_capped} directly, {t_capped} at the 24-month cap"
       f" where the generated value exceeds 24)")
-print(f"  largest |published - generated| below the cap: {max_miss:.4f} (printed step 0.01)")
+print(f"  largest |published - generated| below the cap: {max_miss:.5f} (printed step 0.01)")
 print("Pathology ID, sheet rows 2-186:")
 print("  random.seed(42); random.sample(range(1000, 10000), 185), as 'ICC-%08d'")
 print(f"  {id_ok} of 185 reproduced")

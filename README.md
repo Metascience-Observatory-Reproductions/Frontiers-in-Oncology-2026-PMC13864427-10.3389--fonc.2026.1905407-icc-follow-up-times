@@ -5,7 +5,7 @@
 - The supplementary file `Table1.xlsx` holds one row per patient for the 185 patients of the study. In it, the follow-up time `Time(month)` of all 98 favorable-prognosis patients equals NumPy's first 98 normal draws after `np.random.seed(42)`, as `23.6596 + 0.3 × z` capped at 24 months and rounded to 2 decimals. 90 values match directly; the other 8 are printed as 24 at exactly the rows where the draw exceeds 24.
 - The `Pathology ID` of all 185 patients equals Python's `random.seed(42); random.sample(range(1000, 10000), 185)`, written as `ICC-` plus 8 digits, in sheet order.
 - The paper presents the sheet as clinical data: "Clinical data were extracted from pre-existing electronic medical records of 185 ICC patients" (Methods), and "The original contributions presented in the study are included in the article/Supplementary Material" (Data availability statement). No sentence says that any value was generated.
-- The sheet is the analysed dataset: it reproduces all 8 mean ± SD pairs and all 14 categorical count pairs and χ² values of Tables 1 and 2. The Kaplan–Meier curves of Figure 4 do not come from it: their time axis runs to 84 months with patients still at risk, while the sheet's times end at 24 months.
+- The sheet is the analysed dataset: it reproduces all 8 mean ± SD pairs of Tables 1 and 2, and the count pairs and χ² values of 14 of the 15 categorical variables in Table 1 (the sheet has no column for adjuvant therapy). The Kaplan–Meier curves of Figure 4 do not come from it: their time axis runs to 84 months with patients still at risk, while the sheet's times end at 24 months.
 
 ## Paper
 
@@ -38,7 +38,7 @@ Findings discussed in this README file are presented for informational purposes 
    Time(month), favorable group, sheet rows 2-99:
      np.random.seed(42); np.random.normal(23.6596, 0.3, 98), draws 0-97; capped at 24; 2 decimals
      98 of 98 reproduced (90 directly, 8 at the 24-month cap where the generated value exceeds 24)
-     largest |published - generated| below the cap: 0.0049 (printed step 0.01)
+     largest |published - generated| below the cap: 0.00491 (printed step 0.01)
    Pathology ID, sheet rows 2-186:
      random.seed(42); random.sample(range(1000, 10000), 185), as 'ICC-%08d'
      185 of 185 reproduced
@@ -97,7 +97,7 @@ print(time_favorable.tolist())
 print(pathology_id)
 ```
 
-- **Follow-up times, 98 of 98.** Normal with mean 23.6596 and SD 0.3 months, capped at 24 and rounded to 0.01. The 90 values under the cap are within 0.0049 of the generated values. At the 8 rows printed as 24 (sheet rows 5, 8, 22, 33, 67, 73, 75 and 84), the generated value is between 24.066 and 24.215, and no other row's generated value exceeds 24.
+- **Follow-up times, 98 of 98.** Normal with mean 23.6596 and SD 0.3 months, capped at 24 and rounded to 0.01. The 90 values under the cap are within 0.005 of the generated values (largest difference 0.00491). At the 8 rows printed as 24 (sheet rows 5, 8, 22, 33, 67, 73, 75 and 84), the generated value is between 24.066 and 24.215, and no other row's generated value exceeds 24.
 - **Stream positions.** Draws 0–97 of seed 42, in sheet order: draw 0 is row 2, draw 97 is row 99.
 - **Pathology IDs, 185 of 185.** Python's `random.sample` from seed 42, in sheet order, across both groups.
 - **The constants.** The SD is round (0.3). The mean is not: every mean from 23.65905 to 23.65969 reproduces all 98 values with SD 0.3, but 23.66 misses one value (row 44) by 0.0003 beyond the rounding step. The replay kit's fit, `normal(23.6596, 0.3001)`, also reproduces every value.
@@ -174,7 +174,7 @@ The two generators keep separate states, so the blocks share no draws. Each bloc
 
 `python checks.py` prints these, with the numbers:
 
-1. **The sheet is the dataset behind Tables 1 and 2.** All 8 printed mean ± SD pairs (age, BMI and the six indices, both groups) equal the sheet's to 2 decimals. All 14 printed count pairs and χ² values (Pearson, no continuity correction) of Table 1's categorical rows also equal the sheet's. Table 1 also lists "Adjuvant therapy" (YES 40 / 51), for which the sheet has no column.
+1. **The sheet is the dataset behind Tables 1 and 2.** All 8 printed mean ± SD pairs (age, BMI and the six indices, both groups) equal the sheet's to 2 decimals. The printed count pairs and χ² values (Pearson, no continuity correction) of 14 of Table 1's 15 categorical rows also equal the sheet's. Table 1 also lists "Adjuvant therapy" (YES 40 / 51), for which the sheet has no column.
 2. **The printed t values come from the rounded summaries, not the rows.** All 8 printed t values equal Student's t computed from the printed, rounded mean ± SD and n (for example SIRI 0.907, CAR 1.360). None equals the t computed from the sheet's rows (SIRI 0.766, CAR 1.247).
 3. **Follow-up times.** The range 7–24 months and the mean 17.81 equal the sheet's; the stated SD 1.65 does not (sheet: 6.22). The favorable group spans 22.87–24.00 (8 rows at exactly 24), the unfavorable group 7.00–12.00 (13 rows at exactly 12).
 4. **The cap.** The 8 rows at 24.00 are exactly the rows where `23.6596 + 0.3 z` exceeds 24. The largest generated value at the other 90 rows is 23.977.
